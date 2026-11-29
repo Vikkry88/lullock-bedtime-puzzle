@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — one slow puzzle, then sleep</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<canvas id="game" aria-label="Lullock: a slow bedtime puzzle. Drag, or use the left and right arrow keys, to turn the crescent until it settles into the moon dial."></canvas>
+<div id="vignette" aria-hidden="true"></div>
+
+<div id="title" class="overlay">
+  <h1>Lullock</h1>
+  <p class="tagline">One slow puzzle, then sleep.</p>
+  <button id="begin" type="button">Begin</button>
+  <p class="note">Drag slowly, or use &larr; &rarr;. There is nothing to win.</p>
+</div>
+
+<p id="hint" class="overlay hidden">turn the crescent, gently</p>
+<p id="breath" class="overlay hidden" aria-live="polite"></p>
+
+<div id="goodnight" class="overlay hidden">
+  <p class="goodnight-text">Goodnight.</p>
+  <button id="again" type="button">Begin again</button>
+</div>
+
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
